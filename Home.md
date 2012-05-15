@@ -1,4 +1,3 @@
-# Entity Framework Extended Library
 A library the extends the functionality of Entity Framework.
 
 ## Features
