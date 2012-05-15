@@ -1,7 +1,6 @@
-
 ## Overview
 
-To cache query results, use the FromCache extension method located in the `EntityFramework.Extensions` namespace. Below is a sample caching query results. Simply construct the LINQ query as you normally would, then append the `FromCache` extension.
+To cache query results, use the `FromCache` extension method located in the `EntityFramework.Extensions` namespace. Below is a sample caching query results. Simply construct the LINQ query as you normally would, then append the `FromCache` extension.
 	 
     //query is cached using the default settings
     var tasks = db.Tasks
@@ -34,4 +33,4 @@ The `CacheManager` has support for providers.  The default provider uses `Memory
 
 ## Default Cache Policy
 
-When no `CachePolicy` is set, the CachePolicy.Default is used.  You can set the values of `CachePolicy.Default` on application startup to have default settings.
+When no `CachePolicy` is set, the `CachePolicy.Default` is used.  You can set the values of `CachePolicy.Default` on application startup to have default settings.
