@@ -26,10 +26,10 @@ The Query Result Cache also supports tagging the cache so you can expire common 
 
 ## Provider Support
 
-The `CacheManager` has support for providers.  The default provider uses `MemoryCache` to store the cache entries.  To implement a custom provider, implement `ICacheProvider`. The custom provider will then need to be registered in the `IoC` resolver.
+The `CacheManager` has support for providers.  The default provider uses `MemoryCache` to store the cache entries.  To implement a custom provider, implement `ICacheProvider`. The custom provider will then need to be registered in the `Locator` resolver.
 
     // Replace cache provider with Memcached provider
-    IoC.Current.Register<ICacheProvider>(() => new MemcachedProvider());
+    Locator.Current.Register<ICacheProvider>(() => new MemcachedProvider());
 
 ## Default Cache Policy
 
