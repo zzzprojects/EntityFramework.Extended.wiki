@@ -29,3 +29,6 @@ Create an Audit Log
 
     db.SaveChanges();
     var log = audit.LastLog;
+
+    // update the audit log with any database-generated primary key values
+    log.Refresh();
