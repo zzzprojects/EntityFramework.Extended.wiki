@@ -1,7 +1,7 @@
 **Deleting**
     
     //delete all users where FirstName matches
-    context.Users.Delete(u => u.FirstName == "firstname");
+    context.Users.Where(u => u.FirstName == "firstname").Delete();
 
 **Update**
     
