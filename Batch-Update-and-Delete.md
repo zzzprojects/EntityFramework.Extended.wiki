@@ -1,3 +1,9 @@
+## NO LONGER SUPPORTED SINCE 2015
+
+**IMPORTANT:** This library is no longer supported since 2015. We highly recommend you to move to [Entity Framework Plus](http://entityframework-plus.net/?z=ef-extended).
+
+---
+
 **Deleting**
     
     //delete all users where FirstName matches
